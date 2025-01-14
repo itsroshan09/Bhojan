@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/img2">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="वार निवडा"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:background="#A4D8D4D4"
+        android:textSize="20sp"
+        />
+    <Spinner
+        android:id="@+id/daySpinner"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginBottom="8dp"
+        android:layout_margin="20dp"
+        android:textAlignment="center"
+        android:prompt="@string/select_day"
+        android:background="#C1D8D4D4"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="वेळ निवडा"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:background="#A4D8D4D4"
+        android:textSize="20sp"
+        />
+
+    <Spinner
+        android:id="@+id/typeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_margin="20dp"
+        android:textAlignment="center"
+        android:prompt="@string/select_type"
+        android:background="#C1D8D4D4"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="जेवण निवडा"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:background="#A4D8D4D4"
+        android:textSize="20sp"
+        />
+    <Spinner
+        android:id="@+id/itemSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginBottom="8dp"
+        android:layout_margin="20dp"
+        android:textAlignment="center"
+
+        android:background="#C1D8D4D4"/>
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ऍड करा"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#2196F3"
+        android:layout_marginStart="140dp"/>
+
+    <Button
+        android:id="@+id/updateButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="अपडेट करा"
+        android:backgroundTint="#2196F3"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="130dp"/>
+
+</LinearLayout>

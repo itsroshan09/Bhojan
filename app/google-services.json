@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "428624602563",
+    "project_id": "bhojan-4db1b",
+    "storage_bucket": "bhojan-4db1b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428624602563:android:2e5d51c83558597f904976",
+        "android_client_info": {
+          "package_name": "com.dailylife.bhojan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxV-g5PY9Cu4nBzucwIXNzvUknqRz8vaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

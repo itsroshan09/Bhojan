@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">भोजन</string>
+    <string name="select_day">दिवस निवडा</string>
+    <string name="select_type">जेवण निवडा</string>
+    <string-array name="days_array">
+        <item>सोमवार</item>
+        <item>मंगळवार</item>
+        <item>बुधवार</item>
+        <item>गुरुवार</item>
+        <item>शुक्रवार</item>
+        <item>शनिवार</item>
+        <item>रविवार</item>
+
+        <!-- Add other days in Marathi -->
+    </string-array>
+    <string-array name="types_array">
+        <item>दुपार</item>
+        <item>रात्री</item>
+    </string-array>
+    <string-array name="food_items">
+        <item>मठ भाजी</item>
+        <item>वांगे भाजी</item>
+        <item>बटाटे भाजी</item>
+        <item>कोरडे बटाटे भाजी</item>
+        <item>उडीद डाळ</item>
+        <item>मूंग डाळ</item>
+        <item>हरभरे</item>
+        <item>चवळी</item>
+        <item>गिलके</item>
+        <item>गोल भेंडी</item>
+        <item>गवार</item>
+        <item>टमाटे</item>
+        <item>कुर्डाई तार</item>
+        <item>भेंडी</item>
+        <item>कोबी</item>
+        <item>फूल गोबी</item>
+        <item>वरण बट्टी</item>
+        <item>पनीर</item>
+        <item>सोयाबीन</item>
+        <item>दशमी</item>
+        <item>आलू पराठे</item>
+        <item>खिचडी</item>
+        <item>वड्या</item>
+        <item>दाल तडका</item>
+        <item>पाव भाजी</item>
+        <item>शेव भाजी</item>
+        <item>पिठलं</item>
+        <item>मेथी भाजी</item>
+        <item>भोपळ्याचा दशम्या</item>
+        <item>वालच्या शेंगा</item>
+    </string-array>
+
+</resources>

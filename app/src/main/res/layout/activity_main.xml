@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/img2">
+
+    <TextView
+        android:id="@+id/bhojanTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="भोजन"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:textColor="#2196F3"
+        android:layout_marginBottom="16dp"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_add_24"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="50dp"
+        android:onClick="redirect"
+        />
+
+
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/bhojanTextView"
+        android:layout_marginTop="40dp"
+        android:listSelector="#7CBAEC"
+        android:background="#C1D8D4D4"
+        android:textAlignment="center"
+        android:tooltipText="@string/app_name"
+        android:verticalScrollbarPosition="left"
+        />
+
+</RelativeLayout>
